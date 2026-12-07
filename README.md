@@ -37,13 +37,13 @@ The following requirements are needed by this module:
 
 - <a name="requirement_terraform"></a> [terraform](#requirement\_terraform) (>= 1.9)
 
-- <a name="requirement_azurerm"></a> [azurerm](#requirement\_azurerm) (>=4.60.0)
+- <a name="requirement_azurerm"></a> [azurerm](#requirement\_azurerm) (5.7.0)
 
 ## Providers
 
 The following providers are used by this module:
 
-- <a name="provider_azurerm"></a> [azurerm](#provider\_azurerm) (>=4.60.0)
+- <a name="provider_azurerm"></a> [azurerm](#provider\_azurerm) (5.7.0)
 
 ## Required Inputs
 
@@ -176,10 +176,10 @@ Description: Name of the self-hosted gateway registration.
 
 The following resources are used by this module:
 
-- [azurerm_api_management_gateway.this](https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs/resources/api_management_gateway) (resource)
-- [azurerm_api_management_gateway_api.this](https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs/resources/api_management_gateway_api) (resource)
-- [azurerm_api_management_gateway_certificate_authority.this](https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs/resources/api_management_gateway_certificate_authority) (resource)
-- [azurerm_api_management_gateway_host_name_configuration.this](https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs/resources/api_management_gateway_host_name_configuration) (resource)
+- [azurerm_api_management_gateway.this](https://registry.terraform.io/providers/hashicorp/azurerm/5.7.0/docs/resources/api_management_gateway) (resource)
+- [azurerm_api_management_gateway_api.this](https://registry.terraform.io/providers/hashicorp/azurerm/5.7.0/docs/resources/api_management_gateway_api) (resource)
+- [azurerm_api_management_gateway_certificate_authority.this](https://registry.terraform.io/providers/hashicorp/azurerm/5.7.0/docs/resources/api_management_gateway_certificate_authority) (resource)
+- [azurerm_api_management_gateway_host_name_configuration.this](https://registry.terraform.io/providers/hashicorp/azurerm/5.7.0/docs/resources/api_management_gateway_host_name_configuration) (resource)
 
 ## Usage
 
